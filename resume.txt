@@ -1,0 +1,85 @@
+MUHAMMAD YASEEN
++92 3116678395 ⋄ Karachi, PK (Open to Relocate)
+yaseendevlang@gmail.com ⋄ linkedin.com/in/muhammad-yaseen-74670b1a2 ⋄ github.com/MYaseenK20
+OBJECTIVE
+Results-driven Android Developer with 4+ years of proven expertise in building high-performance mobile applications
+serving 10M+ users. Specialized in Kotlin, Jetpack Compose, and modern Android architecture. Demonstrated ability
+to maintain 99% crash-free rates while delivering scalable solutions across mobile, TV, and enterprise platforms.
+Hands-on experience with React Native. Currently expanding expertise into AI-powered mobile solutions and LLM
+integration.
+SKILLS
+Mobile Development: Kotlin, Java, Android SDK, Jetpack Compose, XML Layouts, Material Design
+Architecture & Patterns: MVVM, MVI, Coroutines, Flow, Room Database, Retrofit, Dagger/Hilt
+Cross-Platform & Backend: React Native, JavaScript, RESTful APIs, Firebase Suite, Cloud Messaging
+Tools & Practices: Git & GitHub, Android Studio, Gradle, Google Play Console, Agile/Scrum
+AI & Emerging Tech: LLMs, Agentic AI, RAG, FastAPI, Prompt Engineering, Mobile–AI Integration
+Soft Skills: Problem-Solving, Technical Leadership, Cross-Functional Collaboration, Mentoring
+EXPERIENCE
+Senior Assistant Manager – Android Developer Feb 2025 – Present
+Imtiaz Super Market Karachi, PK
+• Resolved critical 1.5-year-old PDA GRN app bottleneck by analyzing complex legacy code and implementing
+a complete end-to-end solution, dramatically improving warehouse operations efficiency at Imtiaz, the leading
+retail chain in Pakistan.
+• Developed and launched multiple Android applications on demand, consistently meeting aggressive business
+requirements and tight delivery timelines.
+• Enhanced existing applications through performance optimization and UX improvements, boosting operational
+efficiency and elevating overall user experience.
+Android Developer Mar 2024 – Feb 2025
+Techelix Karachi, PK
+• Architected and launched production-ready fitness app using Jetpack Compose, serving 30K–50K monthly active
+users with 99% crash-free performance.
+• Managed maintenance and feature development for 3 live applications through proactive monitoring, Firebase
+Crashlytics, and rapid bug resolution.
+• Implemented modern Android practices including MVVM architecture, Kotlin Coroutines, Flow, and comprehensive unit testing frameworks.
+Android Developer Sep 2022 –Feb 2024
+Meta Frolic Labs (Formerly Salsoft Technologies) Karachi, PK
+• Engineered OysterVPN Android application from concept to production, implementing secure VPN protocols,
+network optimization, and third-party SDK integrations.
+• Expanded product reach by 40% through Android TV and Fire TV app development, opening new market
+segments and increasing platform accessibility.
+• Partnered with UI/UX team to deliver pixel-perfect interfaces with smooth animations, translating wireframes
+into intuitive user experiences.
+Junior Android Developer May 2022 – Sept 2022
+Si Global Solution Karachi, PK
+• Delivered critical feature for enterprise application serving 10M+ users, earning direct client commendation for
+exceptional code quality and timely delivery.
+• Designed and built custom keyboard application, demonstrating strong versatility in tackling diverse and complex
+Android development challenges.
+• Rapidly adapted to large-scale codebase and contributed production-ready code within first month, showcasing
+quick learning and technical proficiency.
+EDUCATION
+Advanced Diploma in Software Engineering, Aptech Learning Center 2020 – 2023
+Relevant Coursework: Object-Oriented Programming, Mobile Application Development, Database Management, Web
+Technologies, Software Engineering Principles.
+PROJECTS
+PDA GRN System. Goods Received Note system for PDA devices enabling real-time inventory verification against
+purchase orders, improving warehouse accuracy and operational speed at Imtiaz Super Market.
+Spark Membership. Comprehensive management platform for martial arts schools, gyms, and fitness studios
+featuring automated workflows, class scheduling, member check-in, payment processing, and CRM capabilities.
+(www.sparkmembership.com)
+OysterVPN. Led full-stack Android development for security-focused VPN product across mobile and TV platforms,
+implementing OpenVPN protocols and server management with 182+ servers across 22+ countries. (Try it here)
+Status Saver for WhatsApp. Engineered advanced media management features including “Delete for Everyone”
+recovery and video splitting functionality, demonstrating deep Android system-level programming.
+ACHIEVEMENTS
+• Portfolio Recognition: My personal web development portfolio was featured by renowned US-based YouTuber
+Dennis Ivy in his “Best Developer Portfolios” showcase on YouTube.
+• User Impact: Delivered features for a 10M+ user enterprise application and built a fitness app serving 50K
+monthly active users with 99% crash-free performance.
+CERTIFICATIONS AND PARTICIPATION
+• Working with Data in Android (Meta) – Covers fundamentals and advanced techniques of working with
+data in Android applications, including data storage, retrieval, and manipulation using modern frameworks and
+best practices.
+• Advanced Programming in Kotlin (Meta) – Covers advanced object-oriented principles, managing Activities for seamless UX, unit testing with mocks and fakes, and lambda expressions for efficient functional
+programming.
+• Cisco – Introduction to Cybersecurity – Foundational course covering global cyber threats, vulnerabilities,
+and defense strategies, with insight into career opportunities in the cybersecurity field.
+• Techtrons – Competitive online quiz event engaging students from 15 countries, centered on speed and accuracy
+in a “Fastest Finger First” format.
+• Aptech Vision – Program embodying the vision of turning students into highly employable, market-ready
+professionals.
+• English Access Microscholarship Program – US State Department-funded program offering foundational
+English language skills, enhancing educational and career prospects for participants aged 13–20. 
+
+
+
